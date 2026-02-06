@@ -1,0 +1,134 @@
+[
+  {
+    "name": "",
+    "prompt": ""
+  },
+  {
+    "name": "[Professional] Softbox Effect",
+    "prompt": "...bathed in light diffused through a large studio-quality softbox, creating gentle gradients and soft, wrap-around illumination that eliminates harsh shadows."
+  },
+  {
+    "name": "[Standard] Hard Direct Sun",
+    "prompt": "...under intense, direct midday sun from high above, creating high-contrast, razor-sharp shadows and bright, brilliant highlights."
+  },
+  {
+    "name": "[Standard] Muted Overcast",
+    "prompt": "...illuminated by the flat, muted light of a thick overcast sky, providing cool, even illumination with no discernible shadows and a desaturated mood."
+  },
+  {
+    "name": "[Standard] Back Lighting",
+    "prompt": "...with a powerful light source positioned directly behind, creating a bright halo of light around the silhouette and leaving the front in a dark, mysterious glow."
+  },
+  {
+    "name": "[Creative] Top-Down Noir",
+    "prompt": "...hit by a single harsh light from directly above, casting deep, vertical shadows and creating a gritty, cinematic film noir aesthetic."
+  },
+  {
+    "name": "[Standard] Incandescent Glow",
+    "prompt": "...bathed in the warm, flickering amber glow of an incandescent bulb, creating a cozy, high-temperature light that softens all surrounding textures."
+  },
+  {
+    "name": "[Creative] Neon Wash",
+    "prompt": "...drenched in a wash of saturated pink and cyan neon light, creating sharp, colorful reflections and vibrant multi-chromatic highlights."
+  },
+  {
+    "name": "[Creative] Volumetric",
+    "prompt": "...pierced by shafts of volumetric light cutting through a hazy atmosphere, creating visible beams that catch floating dust motes."
+  },
+  {
+    "name": "[Creative] Caustics",
+    "prompt": "...covered in dancing caustic patterns and refracted light ripples, as if light is passing through a glass crystalline structure or water nearby."
+  },
+  {
+    "name": "[Professional] Rembrandt Light",
+    "prompt": "...lit in a classic Rembrandt style, with a strong key light creating a distinctive, small triangle of light on the shadowed side."
+  },
+  {
+    "name": "[Professional] Motivated Light",
+    "prompt": "...illuminated solely by a single candle held in the center of the frame, casting a warm, flickering orange glow that falls off rapidly into total darkness."
+  },
+  {
+    "name": "[Creative] Prism Rainbow",
+    "prompt": "...streaked with a vibrant, spectral rainbow of light refracted through a glass prism, projecting a sharp, colorful spectrum across every surface."
+  },
+  {
+    "name": "[Standard] Golden Hour",
+    "prompt": "...bathed in the long, honey-colored rays of a setting sun low on the horizon, casting a warm, nostalgic glow and stretching shadows across the landscape."
+  },
+  {
+    "name": "[Creative] Bioluminescent",
+    "prompt": "...illuminated by a faint, pulsing electric blue bioluminescence emanating from nearby flora, casting an ethereal, cool-toned light on every surface."
+  },
+  {
+    "name": "[Standard] Firelight Flicker",
+    "prompt": "...lit by the erratic, dancing orange and red light of a roaring campfire, creating deep, shifting shadows and high-contrast warmth."
+  },
+  {
+    "name": "[Standard] Moonlight Chill",
+    "prompt": "...shrouded in the pale, silvery-blue light of a full moon, creating a serene, low-visibility environment with soft, desaturated highlights."
+  },
+  {
+    "name": "[Creative] Cyberpunk Strobe",
+    "prompt": "...captured in the frozen moment of a bright white strobe light flashing against a dark background, creating sharp, clinical outlines and freezing all motion."
+  },
+  {
+    "name": "[Creative] Stained Glass",
+    "prompt": "...projected with a complex mosaic of multicolored light filtering through an ornate stained glass window, painting the subject in vivid, geometric patterns."
+  },
+  {
+    "name": "[Creative] Underwater Dapples",
+    "prompt": "...submerged in a deep teal environment with shimmering light rays dancing through the surface, creating moving patterns of bright, dappled sunlight."
+  },
+  {
+    "name": "[Standard] Flashlight Beam",
+    "prompt": "...caught in the narrow, circular beam of a handheld flashlight, creating a localized bright spot with a sharp fall-off into pitch-black surroundings."
+  },
+  {
+    "name": "[Creative] Mercury Vapor",
+    "prompt": "...lit by the eerie, flickering green-tinted light of an old mercury vapor street lamp, casting a sickly, industrial pallor over the entire scene."
+  },
+  {
+    "name": "[Creative] Arctic Twilight",
+    "prompt": "...immersed in the soft, diffused indigo and violet hues of an arctic polar night, with a gentle, shadowless light that blends the sky and ground."
+  },
+  {
+    "name": "[Professional] Key Light Focus",
+    "prompt": "...dominated by a primary, high-intensity key light source that establishes the main exposure and casts the primary shadows."
+  },
+  {
+    "name": "[Professional] Fill Light Balance",
+    "prompt": "...revealing details in the shadows with a soft fill light, reducing contrast while maintaining the directionality of the main source."
+  },
+  {
+    "name": "[Professional] Rim Light Halo",
+    "prompt": "...separated from the background by a strong rim light outlining the silhouette with a bright, defining edge."
+  },
+  {
+    "name": "[Professional] High-Key Lighting",
+    "prompt": "...exposed in a high-key style, eliminating dark shadows to create a bright, airy, and optimistic atmosphere with predominantly white tones."
+  },
+  {
+    "name": "[Professional] Low-Key Chiaroscuro",
+    "prompt": "...composed in a low-key style, dominated by deep blacks and shadows, revealing only necessary details through selective illumination."
+  },
+  {
+    "name": "[Professional] Specular Highlight",
+    "prompt": "...accentuated by sharp specular highlights reflecting off glossy surfaces, defining the wet or metallic texture of the subject."
+  },
+  {
+    "name": "[Professional] Global Illumination",
+    "prompt": "...rendered with global illumination, where light bounces naturally between colored surfaces, tinting shadows with reflected hues."
+  },
+  {
+    "name": "[Professional] Color Temperature Contrast",
+    "prompt": "...juxtaposing warm 3200K tungsten interior light against cool 5600K daylight entering from a window for vivid color contrast."
+  },
+  {
+    "name": "[Professional] Gobo Projection",
+    "prompt": "...patterned with shadows cast by a gobo cutout, projecting complex shapes like window blinds or foliage across the subject."
+  },
+  {
+    "name": "[Professional] Inverse Square Fall-off",
+    "prompt": "...demonstrating rapid light fall-off, where the subject is bright but the background quickly fades into total darkness due to distance."
+  }
+]

@@ -1,0 +1,346 @@
+[
+  {
+    "name": "",
+    "prompt": ""
+  },
+  {
+    "name": "Low Angle",
+    "prompt": "(Low-angle shot: camera positioned below eye level, looking up at the subject. Creates a sense of power, dominance, and monumentality. appears larger, more imposing against the background.)"
+  },
+  {
+    "name": "High Angle",
+    "prompt": "(High-angle shot: camera positioned above eye level, looking down at the subject. Creates vulnerability, smallness, or overview perspective. Subject appears diminished or subordinate in the frame.)"
+  },
+  {
+    "name": "Eye Level",
+    "prompt": "(Eye-level shot: camera positioned at the subject's eye height, creating neutral, natural perspective. Establishes equality and realism, neither empowering nor diminishing the subject.)"
+  },
+  {
+    "name": "Extreme Low Angle",
+    "prompt": "(Extreme low-angle shot: camera positioned very close to ground level, looking sharply upward. Creates dramatic scale distortion, towering effect, and powerful sense of dominance or intimidation.)"
+  },
+  {
+    "name": "Extreme High Angle",
+    "prompt": "(Extreme high-angle shot: camera positioned far above subject, looking steeply downward. Creates isolation, vulnerability, or god's-eye perspective. Subject appears tiny within vast environment.)"
+  },
+  {
+    "name": "Worm-Eye View",
+    "prompt": "(View from below the subject, worm's-eye perspective, camera close to ground, looking up. Exaggerated scale, low-angle composition, emphasizing height and dominance of the subject.)"
+  },
+  {
+    "name": "Bird-Eye View",
+    "prompt": "(Mild aerial viewpoint: the camera is placed above the subject, angled downward to create a clear bird's-eye view without distortion.)"
+  },
+  {
+    "name": "Dutch Angle",
+    "prompt": "(Mild Dutch camera angle: the camera is intentionally tilted off-balance on the roll axis, giving the composition a diagonal, dynamic feel, but with only a small tilt—not a full rotation.)"
+  },
+  {
+    "name": "Dutch Tilt",
+    "prompt": "(Dutch tilt composition: camera rolled on its axis, creating slanted horizon line and diagonal perspective. Generates tension, disorientation, or psychological unease in the frame.)"
+  },
+  {
+    "name": "Canted Angle",
+    "prompt": "(Canted angle shot: camera tilted sideways off horizontal axis, creating oblique composition. Conveys instability, tension, or dynamic energy through off-kilter framing.)"
+  },
+  {
+    "name": "Overhead Angle",
+    "prompt": "(Overhead shot: camera positioned directly above subject, pointing straight down. Creates flat, graphic composition showing spatial relationships and patterns from above.)"
+  },
+  {
+    "name": "Top-Down Angle",
+    "prompt": "(Top-down perspective: camera looking directly downward onto subject from above. Emphasizes layout, arrangement, and spatial design with flattened perspective.)"
+  },
+  {
+    "name": "Oblique Angle",
+    "prompt": "(Oblique angle shot: camera positioned at diagonal angle to subject, neither parallel nor perpendicular. Creates depth, dimension, and dynamic three-dimensional perspective.)"
+  },
+  {
+    "name": "Side Angle",
+    "prompt": "(Side-angle shot: camera positioned perpendicular to subject, capturing pure profile view. Emphasizes silhouette, outline, and lateral dimension of subject.)"
+  },
+  {
+    "name": "Front Angle",
+    "prompt": "(Front-facing angle: camera positioned directly in front of subject, creating symmetrical frontal view. Establishes direct confrontation, intimacy, or formal presentation.)"
+  },
+  {
+    "name": "Back Angle",
+    "prompt": "(Back-angle shot: camera positioned behind subject, showing rear view. Creates mystery, anonymity, or shares subject's perspective of what lies ahead.)"
+  },
+  {
+    "name": "Three-Quarter Angle",
+    "prompt": "(Three-quarter angle shot: camera positioned at 45-degree angle to subject, showing both front and side. Creates depth, dimensionality, and natural, flattering perspective.)"
+  },
+  {
+    "name": "Profile Angle",
+    "prompt": "(Profile shot: camera capturing subject from pure side view, showing complete silhouette. Emphasizes facial features, body contour, and outline against background.)"
+  },
+  {
+    "name": "Diagonal Angle",
+    "prompt": "(Strong diagonal layout: the composition positions the subject along a bold diagonal path, enhancing energy and flow within the frame.)"
+  },
+  {
+    "name": "Tilt-Up Angle",
+    "prompt": "(Tilt-up composition: camera angled upward from lower position, gradually revealing subject from bottom to top. Creates anticipation, grandeur, or revealing movement.)"
+  },
+  {
+    "name": "Tilt-Down Angle",
+    "prompt": "(Tilt-down composition: camera angled downward from higher position, showing subject from top descending. Creates survey, assessment, or descending perspective.)"
+  },
+  {
+    "name": "Pov Angle",
+    "prompt": "(Point-of-view shot: camera positioned to replicate exact perspective of a character's eyes. Creates immersive, subjective experience of seeing through character's viewpoint.)"
+  },
+  {
+    "name": "Reverse Pov Angle",
+    "prompt": "(Reverse POV shot: camera showing what is looking at the POV character. Reveals the subject of character's gaze, completing visual conversation between perspectives.)"
+  },
+  {
+    "name": "Back-To-Camera Angle",
+    "prompt": "(Back-to-camera shot: subject positioned with back toward camera, facing away. Creates anonymity, contemplation, or shares subject's forward-looking perspective.)"
+  },
+  {
+    "name": "Extreme Wide Shot",
+    "prompt": "(Extreme wide shot: camera positioned very far from subject, showing vast environment. Subject appears small within expansive landscape, emphasizing scale and context.)"
+  },
+  {
+    "name": "Wide Shot",
+    "prompt": "(Wide shot: camera captures subject fully within environment, showing complete body and surrounding space. Establishes location, context, and spatial relationships.)"
+  },
+  {
+    "name": "Long Shot",
+    "prompt": "(Long shot: camera positioned at distance showing full subject from head to toe with surrounding space. Balances subject presence with environmental context.)"
+  },
+  {
+    "name": "Full Body Shot",
+    "prompt": "(Full body shot: camera framing captures subject's entire body from head to feet. Shows complete physical presence, posture, and body language within frame.)"
+  },
+  {
+    "name": "Medium Long Shot",
+    "prompt": "(Medium long shot: camera frames subject from approximately knees upward. Often called \"cowboy shot,\" balancing body language visibility with facial detail.)"
+  },
+  {
+    "name": "Medium Shot",
+    "prompt": "(Medium shot: camera frames subject from waist up, showing torso, arms, and head. Balances facial expression with body language and gestures.)"
+  },
+  {
+    "name": "Medium Close-Up",
+    "prompt": "(Medium close-up shot: camera frames subject from chest upward, emphasizing face while including shoulders. Intimate yet maintaining some physical context.)"
+  },
+  {
+    "name": "Close-Up",
+    "prompt": "(Close-up: the camera is positioned very near the subject, capturing all subject in the frame.)"
+  },
+  {
+    "name": "Extreme Close-Up",
+    "prompt": "(Extreme close-up shot: camera frames very tight on specific detail—eyes, mouth, hands, or object. Creates intense intimacy, emphasis, or dramatic focus.)"
+  },
+  {
+    "name": "Macro Shot",
+    "prompt": "(Macro shot: camera with macro lens positioned extremely close to small subject, revealing minute details invisible to naked eye. Creates abstract, detailed, magnified perspective.)"
+  },
+  {
+    "name": "Cowboy Shot",
+    "prompt": "(Cowboy shot: camera frames subject from mid-thigh upward, traditionally showing gunbelt in Western films. Emphasizes stance, readiness, and body language.)"
+  },
+  {
+    "name": "Knee Shot",
+    "prompt": "(Knee shot: camera frames subject from knees upward, showing most of body while maintaining facial detail. Provides strong sense of physical presence.)"
+  },
+  {
+    "name": "Shoulder Shot",
+    "prompt": "(Shoulder shot: camera frames subject from shoulders up, focusing on face and upper torso. Creates intimacy while maintaining personal space boundary.)"
+  },
+  {
+    "name": "Bust Shot",
+    "prompt": "(Bust shot: camera frames subject from chest upward, capturing head, neck, and upper torso. Classic portrait framing emphasizing facial expression and upper body.)"
+  },
+  {
+    "name": "Headshot",
+    "prompt": "(Headshot: camera tightly frames subject's head and face, filling frame from top of head to just below chin. Maximum facial detail and emotional intimacy.)"
+  },
+  {
+    "name": "Tight Shot",
+    "prompt": "(Tight shot: camera framed extremely close to subject with minimal surrounding space. Creates claustrophobic, intense, or highly focused composition.)"
+  },
+  {
+    "name": "Centered Composition",
+    "prompt": "(Centered composition: subject positioned in exact center of frame, creating symmetrical, balanced, formal arrangement. Emphasizes subject importance and stability.)"
+  },
+  {
+    "name": "Rule-Of-Thirds Composition",
+    "prompt": "(Rule-of-thirds composition: frame divided into 3x3 grid, subject positioned along gridlines or intersections. Creates balanced, natural, visually pleasing arrangement.)"
+  },
+  {
+    "name": "Symmetrical Shot",
+    "prompt": "(Symmetrical shot: composition with balanced elements mirrored on either side of central axis. Creates harmony, formality, and aesthetic perfection.)"
+  },
+  {
+    "name": "Asymmetrical Shot",
+    "prompt": "(Asymmetrical shot: composition with unbalanced element distribution, creating visual tension. Generates dynamic interest through intentional imbalance.)"
+  },
+  {
+    "name": "Minimalist Shot",
+    "prompt": "(Minimalist shot: composition with minimal elements, abundant empty space, simple forms. Emphasizes subject through reduction and negative space.)"
+  },
+  {
+    "name": "Busy Composition",
+    "prompt": "(Busy composition: frame filled with multiple elements, details, and visual information. Creates complexity, energy, or overwhelming sensory experience.)"
+  },
+  {
+    "name": "Negative Space Shot",
+    "prompt": "(Negative space shot: composition emphasizing empty areas around subject, using emptiness as design element. Creates isolation, focus, or breathing room.)"
+  },
+  {
+    "name": "Leading Lines Shot",
+    "prompt": "(Leading lines composition: visual lines within frame guide viewer's eye toward subject. Creates depth, direction, and purposeful visual flow.)"
+  },
+  {
+    "name": "Foreground Framing Shot",
+    "prompt": "(Foreground framing shot: elements in foreground create natural frame around subject. Adds depth, context, and directs attention to main subject.)"
+  },
+  {
+    "name": "Over-The-Shoulder Shot",
+    "prompt": "(Over-the-shoulder shot: camera positioned behind one subject's shoulder, looking toward another. Creates conversational perspective and spatial relationship.)"
+  },
+  {
+    "name": "Reaction Shot",
+    "prompt": "(Reaction shot: camera captures subject responding to off-screen action or dialogue. Emphasizes emotional response and character perspective.)"
+  },
+  {
+    "name": "Two-Shot",
+    "prompt": "(Two-shot: camera frames two subjects within same composition. Establishes relationship, interaction, or comparison between characters.)"
+  },
+  {
+    "name": "Three-Shot",
+    "prompt": "(Three-shot: camera frames three subjects within composition, showing group dynamic. Creates triangular visual relationship and social interaction.)"
+  },
+  {
+    "name": "Group Shot",
+    "prompt": "(Group shot: camera captures multiple subjects arranged together in frame. Emphasizes collective presence, community, or ensemble dynamic.)"
+  },
+  {
+    "name": "Tracking Shot",
+    "prompt": "(Tracking shot aesthetic: composition suggesting camera movement following subject laterally. Creates dynamic sense of motion, pursuit, or accompaniment.)"
+  },
+  {
+    "name": "Dolly Shot",
+    "prompt": "(Dolly shot style: composition implying camera physically moving toward or away from subject on track. Creates smooth approach or retreat with depth change.)"
+  },
+  {
+    "name": "Crane Shot",
+    "prompt": "(Crane shot perspective: composition suggesting camera positioned on crane, capable of sweeping vertical and horizontal movement. Creates grand, elevated, cinematic perspective.)"
+  },
+  {
+    "name": "Boom Shot",
+    "prompt": "(Boom shot style: composition implying camera on boom arm, moving vertically. Creates rising or lowering perspective with dramatic reveal.)"
+  },
+  {
+    "name": "Zoom Shot",
+    "prompt": "(Zoom shot aesthetic: composition suggesting focal length change, appearing to move closer or farther. Creates intensity increase or dramatic distance change.)"
+  },
+  {
+    "name": "Push-In Shot",
+    "prompt": "(Push-in composition: framing suggesting camera moving steadily closer to subject. Creates building tension, intimacy, or focused attention.)"
+  },
+  {
+    "name": "Pull-Back Shot",
+    "prompt": "(Pull-back composition: framing suggesting camera moving away from subject, revealing context. Creates revelation, scope expansion, or isolation.)"
+  },
+  {
+    "name": "Pan Shot",
+    "prompt": "(Pan shot style: composition implying horizontal camera rotation across scene. Creates sweeping survey, landscape revelation, or spatial exploration.)"
+  },
+  {
+    "name": "Tilt Shot",
+    "prompt": "(Tilt shot aesthetic: composition suggesting vertical camera rotation, scanning up or down. Creates height revelation or vertical space exploration.)"
+  },
+  {
+    "name": "Arc Shot",
+    "prompt": "(Arc shot composition: framing suggesting camera moving in curved path around subject. Creates dimensional reveal, dynamic perspective, and circular motion.)"
+  },
+  {
+    "name": "360-Degree Shot",
+    "prompt": "(360-degree perspective: composition implying complete circular camera path around subject. Creates comprehensive spatial understanding and dynamic rotation.)"
+  },
+  {
+    "name": "Static Shot",
+    "prompt": "(Static shot: camera fixed in single position without movement. Creates stability, observation, and deliberate, contemplative framing.)"
+  },
+  {
+    "name": "Wide-Angle Shot",
+    "prompt": "(Wide-angle lens shot: composition showing expanded field of view with slight barrel distortion. Exaggerates space, depth, and environmental scope.)"
+  },
+  {
+    "name": "Ultra-Wide Shot",
+    "prompt": "(Ultra-wide lens shot: composition with extremely expanded field of view and pronounced barrel distortion. Creates dramatic spatial exaggeration and immersive perspective.)"
+  },
+  {
+    "name": "Fisheye Shot",
+    "prompt": "(Fisheye lens shot: composition with spherical distortion creating circular, bulging perspective. Dramatically warps space, creating surreal, immersive viewpoint.)"
+  },
+  {
+    "name": "Telephoto Shot",
+    "prompt": "(Telephoto lens shot: composition with compressed perspective, flattened depth, and narrow field of view. Creates isolated subject with beautifully blurred background.)"
+  },
+  {
+    "name": "Portrait-Lens Shot",
+    "prompt": "(Portrait-lens shot: composition with shallow depth of field, subject sharp against softly blurred background. Creates pleasing bokeh and subject isolation.)"
+  },
+  {
+    "name": "Macro-Lens Shot",
+    "prompt": "(Macro-lens shot: composition capturing extreme detail of small subject at very close range. Reveals microscopic textures and details with minimal depth of field.)"
+  },
+  {
+    "name": "Tilt-Shift Shot",
+    "prompt": "(Tilt-shift lens shot: composition with selective focus plane, creating miniature effect or corrected perspective. Produces dreamy, toy-like, or architecturally corrected view.)"
+  },
+  {
+    "name": "Anamorphic Shot",
+    "prompt": "(Anamorphic lens shot: composition with characteristic wide aspect ratio, horizontal lens flares, and oval bokeh. Creates cinematic, premium visual aesthetic.)"
+  },
+  {
+    "name": "First-Person Shot",
+    "prompt": "(First-person perspective: camera represents character's own eyes, showing what they see. Creates immersive, subjective experience of being the character.)"
+  },
+  {
+    "name": "Third-Person Shot",
+    "prompt": "(Third-person perspective: camera observing subject from outside their body. Creates objective viewpoint watching character from external position.)"
+  },
+  {
+    "name": "Object Pov Shot",
+    "prompt": "(Object POV shot: camera positioned at perspective of inanimate object, showing scene from object's \"viewpoint.\" Creates unusual, creative perspective.)"
+  },
+  {
+    "name": "Drone Shot",
+    "prompt": "(Drone shot perspective: elevated aerial view with smooth, floating quality. Creates sweeping, bird's-eye perspective with contemporary aesthetic.)"
+  },
+  {
+    "name": "Surveillance Camera Shot",
+    "prompt": "(Surveillance camera angle: high-corner mounted perspective with wide-angle distortion, timestamp overlay aesthetic. Creates voyeuristic, security monitoring viewpoint.)"
+  },
+  {
+    "name": "Security Cam Angle",
+    "prompt": "(Security cam perspective: fixed high-angle viewpoint with grainy quality, suggesting CCTV footage. Creates documentary, monitoring, or found-footage aesthetic.)"
+  },
+  {
+    "name": "Dashcam Angle",
+    "prompt": "(Dashcam perspective: forward-facing view from vehicle dashboard, showing road ahead. Creates point-of-view from driver's position with characteristic wide angle.)"
+  },
+  {
+    "name": "Bodycam Angle",
+    "prompt": "(Bodycam perspective: chest-height POV with slight bounce, showing forward view with partial body visible. Creates documentary, law-enforcement, or action aesthetic.)"
+  },
+  {
+    "name": "Helmet Cam Shot",
+    "prompt": "(Helmet cam perspective: head-mounted viewpoint showing first-person view from subject's head position. Creates extreme sports, action, or immersive adventure aesthetic.)"
+  },
+  {
+    "name": "Microscope Pov",
+    "prompt": "(Microscope viewpoint: extreme magnification showing microscopic details with circular vignette. Creates scientific, detailed perspective of tiny subjects.)"
+  },
+  {
+    "name": "Telescope Pov",
+    "prompt": "(Telescope viewpoint: distant view through circular vignette, showing magnified far-away subjects. Creates astronomical, surveillance, or distant observation perspective.)"
+  }
+]
